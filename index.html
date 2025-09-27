@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Filter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Product List</h1>
+    <div class="filter">
+        <label for="minPrice">Min Price:</label>
+        <input type="number" id="minPrice" placeholder="0">
+        <label for="maxPrice">Max Price:</label>
+        <input type="number" id="maxPrice" placeholder="100">
+        <button id="filterBtn">Filter</button>
+    </div>
+    <ul id="productList">
+        <li data-price="50">Apple - $50</li>
+        <li data-price="30">Banana - $30</li>
+        <li data-price="70">Cherry - $70</li>
+    </ul>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
